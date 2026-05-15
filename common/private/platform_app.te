@@ -6,3 +6,6 @@ hal_client_domain(platform_app, hal_lineage_livedisplay)
 
 # Allow PowerShare HAL service to be found
 hal_client_domain(platform_app, hal_lineage_powershare)
+
+# PowerInsight
+allow platform_app power_insight_service:service_manager find;
